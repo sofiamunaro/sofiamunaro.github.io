@@ -36,7 +36,8 @@
       ],
       ignoredClasses: ['no-math'],
       throwOnError: false
-    });"></script>
+    });
+    document.querySelectorAll('.katex').forEach(function (el) { el.setAttribute('translate', 'no'); });"></script>
 </head>
 <body>
 
@@ -49,6 +50,11 @@
       </nav>
     </div>
   </header>
+
+  <p class="traducao wrap">
+    <a id="link-traducao" href="https://sofiamunaro-github-io.translate.goog/?_x_tr_sl=pt&amp;_x_tr_tl=en&amp;_x_tr_hl=en">Read in English</a>
+    (machine translation by Google Translate)
+  </p>
 
   <main>
     <article class="wrap post">
@@ -67,7 +73,7 @@
       $$\hat{\beta} = (X^\top X)^{-1} X^\top y$$
 
       <!-- Código: em HTML, troque < por &lt; e > por &gt; dentro do código -->
-<pre><code>x = [1, 2, 3]
+<pre translate="no"><code>x = [1, 2, 3]
 print(sum(x) / len(x))</code></pre>
 
       <!-- Tabela -->
@@ -102,6 +108,8 @@ print(sum(x) / len(x))</code></pre>
       <p>Feito à mão por Sofia, 2026.</p>
     </div>
   </footer>
+
+  <script src="../traducao.js"></script>
 
 </body>
 </html>

@@ -116,6 +116,14 @@ button:focus-visible {
   text-underline-offset: 0.35em;
 }
 
+/* Link para a tradução automática, logo abaixo do cabeçalho */
+.traducao {
+  margin: -1rem auto 0;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
 main { flex: 1; padding-bottom: 4rem; }
 
 /* ---------- Títulos ---------- */
