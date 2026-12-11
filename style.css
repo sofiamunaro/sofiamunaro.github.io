@@ -101,9 +101,9 @@ button:focus-visible {
 
 .site-nav {
   display: flex;
-  gap: 1.5rem;
+  gap: 1.75rem;
   font-family: var(--mono);
-  font-size: 0.95rem;
+  font-size: 1.05rem;
 }
 .site-nav a {
   color: var(--muted);
